@@ -1,0 +1,103 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Suwannaphum:wght@100;300;400;700;900&display=swap');
+
+body{
+    font-size: 1rem;
+}
+
+/* universal  */
+*{
+    font-size: 32px;
+}     
+
+/* typeselector: elementname */
+div{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
+
+/* class selector (.) */
+.box{
+    background-color: blue !important; 
+}
+
+/* attribute selector */
+li[name $= "5"]{
+    color: red;
+}
+
+/* id selector */
+#box-1{
+    background-color: pink;
+}
+
+/* grouping (,) */
+h3,h4{
+    text-decoration: underline dotted;
+}
+
+/* inheritance (parent to children) */
+ol>li:nth-child(2){
+    color: red;
+}
+
+/* combinator  */
+ol li {
+   color: pink;
+}
+
+ol>li:first-child{
+    color: blue;
+    &:hover{
+        text-decoration: underline;
+    }
+}
+
+/* pseudo class and elmeent */
+
+h1:hover{
+    color: red;
+}
+
+h1::first-letter{
+    font-size: 60px;
+}
+
+a:visited{
+    color: darkgreen;
+}
+
+/* properties using with text */
+p{
+   color: red;
+   /* text-align: center; */
+   text-decoration:line-through;
+   text-transform:lowercase;
+   text-indent:30px ;
+   text-shadow: 1px 40px blue  ;
+}
+
+
+h2{
+     font-family: "Suwannaphum", serif;
+}
+
+/* custom font */
+@font-face {
+    font-family: mytacteing;
+    src: url("./font/Tacteing.ttf");
+}
+
+h3{
+    font-family:mytacteing ;
+}
+
+
+
+
+
+
+
+
+
