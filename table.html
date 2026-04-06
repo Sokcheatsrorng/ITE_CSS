@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table in CSS Demonstration</title>
+
+    <!-- internal style -->
+     <style>
+        table{
+            width:50vw;
+            height:400px;
+            margin: auto;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        thead{
+            background-color: darkcyan;
+            color: white;
+        }
+
+        tbody tr>td:first-child{
+            &:not(.first){
+               background-color: pink;
+            }
+        }
+        /* table combine with psuedo */
+        tbody>tr:nth-child(1),thead{
+            background-color: darkgreen;
+            color:white;
+        } 
+      
+     </style>
+</head>
+<body>
+
+    <!-- define on structure of table -->
+     <table border="1">
+        <thead>
+           <tr>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Position</th>
+           </tr>
+        </thead>
+        <!-- tbody -->
+         <tbody>
+            <tr>
+                <td class="first">Koko</td>
+                <td>Female</td>
+                <td>FullStack web developer</td>
+            </tr>
+            <tr>
+                <td>Koko1</td>
+                <td>Male</td>
+                <td>FullStack web developer</td>
+            </tr>
+            <tr>
+                <td>Koko2</td>
+                <td>Male</td>
+                <td>FullStack web developer</td>
+            </tr>
+         </tbody>
+
+         <!-- tfoot -->
+          <tfoot>
+            <tr>
+                <th colspan="2">Total Records: </th>
+                <th>3 records</th>
+            </tr>
+          </tfoot>
+     </table>
+</body>
+</html>

@@ -56,13 +56,13 @@ ol>li:first-child{
 
 /* pseudo class and elmeent */
 
-h1:hover{
+/* h1:hover{
     color: red;
 }
 
 h1::first-letter{
     font-size: 60px;
-}
+} */
 
 a:visited{
     color: darkgreen;
@@ -79,7 +79,7 @@ p{
 }
 
 
-h2{
+h2,h1{
      font-family: "Suwannaphum", serif;
 }
 
